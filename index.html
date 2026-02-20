@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JOY Filter Coffee Powder</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-image: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93');
+            background-size: cover;
+            background-attachment: fixed;
+            color: #333;
+        }
+
+        header {
+            background-color: rgba(75, 46, 30, 0.9);
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        section {
+            background-color: rgba(255,255,255,0.95);
+            margin: 20px;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #4b2e1e;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #8b4513;
+            color: white;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        button {
+            background-color: #25D366;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        input, textarea {
+            width: 95%;
+            padding: 8px;
+            margin: 8px 0;
+        }
+
+        footer {
+            background-color: rgba(75, 46, 30, 0.9);
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>☕ JOY Filter Coffee Powder</h1>
+    <p>Fresh • Pure • Traditional South Indian Taste</p>
+</header>
+
+<section>
+    <h2>🛍 Available Items & Prices</h2>
+    <table>
+        <tr>
+            <th>Product</th>
+            <th>Weight</th>
+            <th>Price</th>
+        </tr>
+        <tr>
+            <td>Pure Filter Coffee Powder</td>
+            <td>250g</td>
+            <td>₹120</td>
+        </tr>
+        <tr>
+            <td>Strong Blend Coffee</td>
+            <td>500g</td>
+            <td>₹220</td>
+        </tr>
+        <tr>
+            <td>Special Degree Coffee</td>
+            <td>1kg</td>
+            <td>₹420</td>
+        </tr>
+    </table>
+</section>
+
+<section>
+    <h2>🏪 Shop Details</h2>
+    <p><strong>Owner:</strong> Mr. ________</p>
+    <p><strong>Opening Hours:</strong> 7:00 AM – 9:00 PM</p>
+    <p><strong>Since:</strong> 2015</p>
+</section>
+
+<section>
+    <h2>📍 Address</h2>
+    <p>Main Road, Near Bus Stand</p>
+    <p>Tirupati, Andhra Pradesh</p>
+    <p>📞 Phone: 9XXXXXXXXX</p>
+</section>
+
+<section>
+    <h2>🛒 Order Online</h2>
+
+    <input type="text" id="name" placeholder="Your Name">
+    <input type="tel" id="phone" placeholder="Your Phone Number">
+    <textarea id="order" placeholder="Enter Product Name & Quantity"></textarea>
+
+    <button onclick="sendOrder()">Place Order via WhatsApp</button>
+</section>
+
+<footer>
+    <p>© 2026 JOY Filter Coffee Powder | All Rights Reserved</p>
+</footer>
+
+<script>
+function sendOrder() {
+    var name = document.getElementById("name").value;
+    var phone = document.getElementById("phone").value;
+    var order = document.getElementById("order").value;
+
+    var message = "New Order from JOY Website:%0A"
+                + "Name: " + name + "%0A"
+                + "Phone: " + phone + "%0A"
+                + "Order: " + order;
+
+    var whatsappNumber = "919XXXXXXXXX"; // Replace with your father's number (91 + number)
+
+    var url = "https://wa.me/" + whatsappNumber + "?text=" + message;
+
+    window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html>
